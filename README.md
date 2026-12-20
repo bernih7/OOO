@@ -2,6 +2,6 @@
 
 由 BerniH 進行相關資料彙整，內容依大鼎旅行社行程說明會資料整理。
 
-線上瀏覽：https://bernih7.github.io/ooo/
+線上瀏覽：https://bernih7.github.io/OOO/
 
 公開版已移除領隊、機場服務人員聯絡電話與團號。
